@@ -17,7 +17,7 @@ seasonality and market growth are built in, the analysis can be checked. No real
 | **Gradient boosting (one model, all series)** | **10.1%** | -1.2% |
 
 - Backtest: 4 rolling-origin folds (train up to a week, forecast the next 13, move on). WAPE = total absolute error
-  divided by total sales. The gradient boosting model beats the naive baseline in every fold (10.0 to 10.2% vs 13.7 to 14.7%).
+  divided by total sales. The gradient boosting model beats the naive baseline in every fold (9.9 to 10.2% vs 13.7 to 14.7%).
 - **Promotion effect:** estimated +24.8% (95% CI +23.9% to +25.7%) from a regression with series, week-of-year and
   market-trend controls; the true value built into the data is +25%.
 - **Honest limit:** the 10-90% prediction range covers 68% of actual values, not the 80% it should. It is too narrow
